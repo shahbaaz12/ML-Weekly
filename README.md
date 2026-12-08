@@ -18,6 +18,6 @@ python -m venv .venv
 
 In JupyterLab, open a notebook inside `1_GettingStarted`. Select the **Python 3** kernel, then choose **Run > Run All Cells**. Read the notes with each step. The notebooks also work when the working folder is the repository root.
 
-Start with `2_PlacementPrediction.ipynb`, then try `3_TaxiTipPrediction.ipynb`. Each notebook can run on its own. The data is included, so you do not need to download it separately.
+Start with `1_PlacementPrediction.ipynb`, then try `2_TaxiTipPrediction.ipynb`. Each notebook can run on its own. The data is included, so you do not need to download it separately.
 
 See the [getting-started README](1_GettingStarted/README.md) for what each project teaches.
